@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "com.ihta.vaunity": "file:C:/Users/Dagny/Documents/ihta/vaunity_package",
     "com.unity.2d.sprite": "1.0.0",
     "com.unity.ai.navigation": "2.0.16",
     "com.unity.collab-proxy": "2.13.6",

@@ -1,4 +1,3 @@
-[submodule "VAUnityDemo/Assets/Plugins/vaunity_package"]
-	path = VAUnityDemo/Assets/Plugins/vaunity_package
-	url = https://git.rwth-aachen.de/ita/vaunity_package.git
-	branch = develop
+[submodule "VAUnityDemo/Packages/com.ihta.vaunity"]
+	path = VAUnityDemo/Packages/com.ihta.vaunity
+	url = https://github.com/IHTA-RWTH-Aachen-University/VAUnity_package

@@ -1,9 +1,9 @@
 {
   "dependencies": {
     "com.ihta.vaunity": {
-      "version": "file:C:/Users/Dagny/Documents/ihta/vaunity_package",
+      "version": "file:com.ihta.vaunity",
       "depth": 0,
-      "source": "local",
+      "source": "embedded",
       "dependencies": {
         "com.unity.inputsystem": "1.20.1"
       }

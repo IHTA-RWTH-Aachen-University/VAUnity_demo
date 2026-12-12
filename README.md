@@ -1,5 +1,5 @@
-# Binaural Songbirds
-This project showcases the integration of the VA framework in Unity using the [VAUnity package](https://git.rwth-aachen.de/ita/vaunity_package).
+# VA Demo - Binaural Songbirds
+This project showcases the integration of the VA framework in Unity using the [VA Unity Package](https://github.com/IHTA-RWTH-Aachen-University/VAUnity_package).
 It was created as part of a seminar at the [IHTA](https://www.akustik.rwth-aachen.de) at RWTH University.
 
 Take a walk through a beautiful forest, listen to singing birds and localize them acoustically.
@@ -22,12 +22,12 @@ Take a walk through a beautiful forest, listen to singing birds and localize the
 # Getting Started
 
 ## Cloning the Project
-It is crucial to recursively clone the repository as the VAUnity package is included as a submodule.
+It is crucial to recursively clone the repository as the [VA Unity Package](https://github.com/IHTA-RWTH-Aachen-University/VAUnity_package) is included as a submodule.
 The most convenient approach is to clone the repository with `git clone --recursive` (tested with Git version 2.41).
 It may be necessary to switch the branch of the submodules; for additional information, please refer to the [Troubleshooting](#troubleshooting) section.
 
 ## Requirements
-This project was created using the Unity Editor version *2019.4.40f1*.
+This project was created using the Unity Editor version *6000.6.8f1*.
 Although it has been briefly tested with other versions and may still function, we recommend using the version mentioned above.
 To manage multiple editor versions (and different projects), Unity offers the [Unity Hub](https://unity.com/download).
 
